@@ -1,7 +1,6 @@
 # ¡Hola! Soy Sebas 
 
-Desarrollador web en formación, interesado en crear
-experiencias digitales y aprender mediante proyectos.
+Desarrollador web en formación | HTML, CSS y JavaScript | Desarrollo de videojuegos con Godot.
 
 ## 🛠️ Tecnologías y herramientas
 
