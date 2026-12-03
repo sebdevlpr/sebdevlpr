@@ -1,16 +1,29 @@
-## Hi there 👋
+# ¡Hola! Soy Sebas 
 
-<!--
-**sebdevlpr/sebdevlpr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador web en formación, interesado en crear
+experiencias digitales y aprender mediante proyectos.
 
-Here are some ideas to get you started:
+## 🛠️ Tecnologías y herramientas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- HTML5 y CSS3
+- JavaScript
+- Git y GitHub
+- Godot Engine y GDScript
+- JSON
+- Mantenimiento y ensamblaje de computadores
+
+##  Sobre mí
+
+- 🎓 Formación académica en tecnología y desarrollo.
+- 🌐 Experiencia académica creando y publicando páginas web.
+- 🎮 Interés en desarrollo de videojuegos con Godot.
+- 📚 Actualmente fortaleciendo mis habilidades de programación.
+
+## 📌 Proyectos destacados
+
+Aquí encontrarás proyectos web, ejercicios de programación
+y experimentos de desarrollo de videojuegos.
+
+## 📫 Contacto
+
+- Bogotá, Colombia
